@@ -1,0 +1,20 @@
+[project]
+name = "mini-rpay-ai"
+version = "0.1.0"
+description = "Learning skeleton that mirrors the RPay AI receptionist architecture."
+readme = "README.md"
+requires-python = ">=3.12"
+# Declared only - nothing is installed automatically.
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
